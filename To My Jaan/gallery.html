@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Memories 📸</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 15px;
+            transition: transform 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Our Beautiful Memories 📸❤️</h1>
+
+    <div class="gallery">
+        <img src="images/photo1.jpeg">
+        <img src="images/photo2.jpeg">
+        <img src="images/photo3.jpeg">
+        <img src="images/photo4.jpeg">
+    </div>
+
+    <div class="nav">
+        <a href="index.html">🏠 Home</a>
+    </div>
+</div>
+
+</body>
+</html>

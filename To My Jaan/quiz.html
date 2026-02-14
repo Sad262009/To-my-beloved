@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>❓ How Much You Know About Me?</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+h1 {
+    color: #ff2d95;
+    margin-bottom: 20px;
+}
+.question {
+    text-align: left;
+    margin: 20px 0;
+}
+.question p {
+    font-weight: bold;
+}
+button {
+    padding: 10px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff2d95;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+button:hover {
+    background-color: #e6007e;
+}
+#result {
+    margin-top: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff2d95;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>❓ How Much You Know About Me?</h1>
+<p>Answer carefully… if you know, you know 😏</p>
+
+<form id="quizForm">
+
+<!-- Question 1 -->
+<div class="question">
+<p>1. My favorite video game character? 🎮</p>
+<input type="radio" name="q1" value="5"> Ghost (Simon Riley)<br>
+<input type="radio" name="q1" value="0"> Mario<br>
+<input type="radio" name="q1" value="0"> Alex<br>
+<input type="radio" name="q1" value="0"> Simon (Other)<br>
+</div>
+
+<!-- Question 2 -->
+<div class="question">
+<p>2. My favorite subject in school? 📚</p>
+<input type="radio" name="q2" value="5"> IME and ICT<br>
+<input type="radio" name="q2" value="0"> Maths<br>
+<input type="radio" name="q2" value="0"> Science<br>
+<input type="radio" name="q2" value="0"> English<br>
+</div>
+
+<!-- Question 3 -->
+<div class="question">
+<p>3. My favorite outfit style? 👕</p>
+<input type="radio" name="q3" value="5"> Casual business man and mafia<br>
+<input type="radio" name="q3" value="0"> Street casual<br>
+<input type="radio" name="q3" value="0"> Gym wear<br>
+<input type="radio" name="q3" value="0"> Formal suit<br>
+</div>
+
+<!-- Question 4 -->
+<div class="question">
+<p>4. My favorite superhero? 🦸</p>
+<input type="radio" name="q4" value="5"> Spider-Man and Iron Man<br>
+<input type="radio" name="q4" value="0"> Batman<br>
+<input type="radio" name="q4" value="0"> Hulk<br>
+<input type="radio" name="q4" value="0"> Thor<br>
+</div>
+
+<!-- Question 5 -->
+<div class="question">
+<p>5. My favorite anime? 🎌</p>
+<input type="radio" name="q5" value="5"> JJK (Jujutsu Kaisen)<br>
+<input type="radio" name="q5" value="0"> Naruto<br>
+<input type="radio" name="q5" value="0"> Dragon Ball<br>
+<input type="radio" name="q5" value="0"> One Piece<br>
+</div>
+
+<!-- Question 6 -->
+<div class="question">
+<p>6. My favorite instrument? 🎸</p>
+<input type="radio" name="q6" value="5"> Guitar<br>
+<input type="radio" name="q6" value="0"> Piano<br>
+<input type="radio" name="q6" value="0"> Drums<br>
+<input type="radio" name="q6" value="0"> Violin<br>
+</div>
+
+<!-- Question 7 -->
+<div class="question">
+<p>7. My favorite sport? 🏏</p>
+<input type="radio" name="q7" value="5"> Cricket<br>
+<input type="radio" name="q7" value="0"> Football<br>
+<input type="radio" name="q7" value="0"> Basketball<br>
+<input type="radio" name="q7" value="0"> Tennis<br>
+</div>
+
+<!-- Question 8 -->
+<div class="question">
+<p>8. My secret wish? 🌟</p>
+<input type="radio" name="q8" value="5"> To make you smile every day<br>
+<input type="radio" name="q8" value="0"> To become rich<br>
+<input type="radio" name="q8" value="0"> To travel the world<br>
+<input type="radio" name="q8" value="0"> To be famous<br>
+</div>
+
+<!-- Question 9 -->
+<div class="question">
+<p>9. My biggest fear? 😱</p>
+<input type="radio" name="q9" value="5"> Losing you ❤️<br>
+<input type="radio" name="q9" value="0"> Heights<br>
+<input type="radio" name="q9" value="0"> Spiders<br>
+<input type="radio" name="q9" value="0"> Darkness<br>
+</div>
+
+<!-- Question 10 -->
+<div class="question">
+<p>10. My favorite video games? 🎮</p>
+<input type="radio" name="q10" value="5"> COD series & Minecraft<br>
+<input type="radio" name="q10" value="0"> FIFA<br>
+<input type="radio" name="q10" value="0"> GTA<br>
+<input type="radio" name="q10" value="0"> Fortnite<br>
+</div>
+
+<!-- Question 11 -->
+<div class="question">
+<p>11. Whom do I fear most? 😅</p>
+<input type="radio" name="q11" value="5"> Her<br>
+<input type="radio" name="q11" value="0"> Mom<br>
+<input type="radio" name="q11" value="0"> Dad<br>
+<input type="radio" name="q11" value="0"> Friends<br>
+</div>
+
+<!-- Question 12 -->
+<div class="question">
+<p>12. My favorite food? 😋</p>
+<input type="radio" name="q12" value="5"> You<br>
+<input type="radio" name="q12" value="0"> Pizza<br>
+<input type="radio" name="q12" value="0"> Burger<br>
+<input type="radio" name="q12" value="0"> Pasta<br>
+</div>
+
+<!-- Question 13 -->
+<div class="question">
+<p>13. What’s my birthday? 🎂</p>
+<input type="radio" name="q13" value="5"> 8th March 2009<br>
+<input type="radio" name="q13" value="0"> 1st Jan 2009<br>
+<input type="radio" name="q13" value="0"> 15th Aug 2009<br>
+<input type="radio" name="q13" value="0"> 10th Oct 2009<br>
+</div>
+
+<!-- Question 14 -->
+<div class="question">
+<p>14. My favorite color? 🎨</p>
+<input type="radio" name="q14" value="5"> Black<br>
+<input type="radio" name="q14" value="0"> Blue<br>
+<input type="radio" name="q14" value="0"> Green<br>
+<input type="radio" name="q14" value="0"> White<br>
+</div>
+
+<!-- Question 15 -->
+<div class="question">
+<p>15. My favorite bike? 🏍️</p>
+<input type="radio" name="q15" value="5"> H2R<br>
+<input type="radio" name="q15" value="0"> R1M<br>
+<input type="radio" name="q15" value="0"> S1000RR<br>
+<input type="radio" name="q15" value="0"> Panigale v4<br>
+</div>
+
+<!-- Question 16 -->
+<div class="question">
+<p>16. My favorite tech company? 💻</p>
+<input type="radio" name="q16" value="5"> Asus<br>
+<input type="radio" name="q16" value="0"> Apple<br>
+<input type="radio" name="q16" value="0"> Samsung<br>
+<input type="radio" name="q16" value="0"> Dell<br>
+</div>
+
+<!-- Question 17 -->
+<div class="question">
+<p>17. Whom do I love more? 💖</p>
+<input type="radio" name="q17" value="5"> her<br>
+<input type="radio" name="q17" value="0"> Mom<br>
+<input type="radio" name="q17" value="0"> Dad<br>
+<input type="radio" name="q17" value="0"> Friends<br>
+</div>
+
+<!-- Question 18 -->
+<div class="question">
+<p>18. Favorite drink? ☕</p>
+<input type="radio" name="q18" value="5"> Coffee<br>
+<input type="radio" name="q18" value="0"> Tea<br>
+<input type="radio" name="q18" value="0"> Pepsi<br>
+<input type="radio" name="q18" value="0"> Water<br>
+</div>
+
+<!-- Question 19 -->
+<div class="question">
+<p>19. My favorite cartoon? 📺</p>
+<input type="radio" name="q19" value="5"> Doraemon<br>
+<input type="radio" name="q19" value="0"> Naruto<br>
+<input type="radio" name="q19" value="0"> Dragon Ball<br>
+<input type="radio" name="q19" value="0"> Tom & Jerry<br>
+</div>
+
+<!-- Question 20 -->
+<div class="question">
+<p>20. My favorite fast food? 🍕</p>
+<input type="radio" name="q20" value="5"> Pizza<br>
+<input type="radio" name="q20" value="0"> Burger<br>
+<input type="radio" name="q20" value="0"> Fries<br>
+<input type="radio" name="q20" value="0"> Hotdog<br>
+</div>
+
+<button type="button" onclick="checkQuiz()">Submit</button>
+</form>
+
+<div id="result"></div>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+    for(let i=1; i<=20; i++){
+        let q = document.getElementsByName('q'+i);
+        for(let j=0; j<q.length; j++){
+            if(q[j].checked){
+                score += parseInt(q[j].value);
+            }
+        }
+    }
+    document.getElementById('result').innerHTML = "Your Score: " + score + " / 100 🎉";
+}
+</script>
+
+</div>
+</body>
+</html>
